@@ -5,7 +5,7 @@
 
 ---
 ## 프로젝트 구조
-![ex_screenshot](./img/structure.JPG)<br>
+![ex_screenshot](../img/structure.JPG)<br>
 <br>
 
 ---
